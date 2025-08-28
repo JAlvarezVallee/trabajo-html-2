@@ -3,9 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Document</title>
+    <meta name="description" content="Perfil de usuario con HTML semántico">
+    <title>Perfil de Usuario</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        header, footer { background: #f4f4f4; padding: 20px; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; }
+        form { margin: 20px 0; }
+        input, textarea { width: 100%; padding: 8px; margin: 5px 0; }
+    </style>
 </head>
 <body>
-<h1>hola</h1>
+    <header>
+       <h1>Joaquín Alvarez Vallée</h1>
+       <img src="https://tn.com.ar/resizer/v2/christian-gray-trabaja-como-profesor-de-educacion-fisica-en-dos-escuelas-de-auckland-foto-auckland-grammar-school-75GGOC6LMZGTFP45L4P6ZLOV2U.png?auth=5871932e0cc56ec5cabe0a92a6a5f280a31f1b40500906735c3fd9fca079ad07&width=767" alt="Foto de perfil" width="300">
+    </header>
+
+    <main>
+        <article>
+            <h2>Biografía</h2>
+            <p>Aquí escribe tu biografía. Habla sobre tus intereses, experiencia y lo que te apasiona.</p>
+        </article>
+
+        <section>
+            <h2>Detalles de Contacto</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th>Método</th>
+                    <th>Información</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Email</td>
+                    <td>walterwhitereal@yahoo.com</td>
+                </tr>
+                <tr>
+                    <td>Teléfono</td>
+                    <td>(505) 117-8987</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Actualizar Perfil</h2>
+            <form>
+                <label>Nombre: <input type="text" name="nombre"></label><br>
+                <label>Email: <input type="email" name="email"></label><br>
+                <label>Biografía: <textarea name="bio" rows="4"></textarea></label><br>
+                <button type="submit">Guardar Cambios</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Perfil. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>
